@@ -1,0 +1,14 @@
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\bin\Debug\net8.0\MaxAdjProductFinder.exe
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\bin\Debug\net8.0\MaxAdjProductFinder.deps.json
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\bin\Debug\net8.0\MaxAdjProductFinder.runtimeconfig.json
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\bin\Debug\net8.0\MaxAdjProductFinder.dll
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\bin\Debug\net8.0\MaxAdjProductFinder.pdb
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\obj\Debug\net8.0\MaxAdjProductFinder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\obj\Debug\net8.0\MaxAdjProductFinder.AssemblyInfoInputs.cache
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\obj\Debug\net8.0\MaxAdjProductFinder.AssemblyInfo.cs
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\obj\Debug\net8.0\MaxAdjProductFinder.csproj.CoreCompileInputs.cache
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\obj\Debug\net8.0\MaxAdjProductFinder.dll
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\obj\Debug\net8.0\refint\MaxAdjProductFinder.dll
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\obj\Debug\net8.0\MaxAdjProductFinder.pdb
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\obj\Debug\net8.0\MaxAdjProductFinder.genruntimeconfig.cache
+C:\Users\Aakash Kalathoor\Source\Repos\MaxAdjProductFinder\MaxAdjProductFinder\obj\Debug\net8.0\ref\MaxAdjProductFinder.dll

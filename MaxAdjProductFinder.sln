@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaxAdjProductFinder", "MaxAdjProductFinder\MaxAdjProductFinder.csproj", "{BB0E5366-189D-4C4D-BB2C-5E4E366619CC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject", "TestProject\TestProject.csproj", "{68E71193-5FCB-4F43-917F-477C54944750}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB0E5366-189D-4C4D-BB2C-5E4E366619CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB0E5366-189D-4C4D-BB2C-5E4E366619CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB0E5366-189D-4C4D-BB2C-5E4E366619CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB0E5366-189D-4C4D-BB2C-5E4E366619CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68E71193-5FCB-4F43-917F-477C54944750}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68E71193-5FCB-4F43-917F-477C54944750}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68E71193-5FCB-4F43-917F-477C54944750}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68E71193-5FCB-4F43-917F-477C54944750}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A6FBC200-E87F-4128-AE8D-A260518A4B57}
+	EndGlobalSection
+EndGlobal
